@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Learning and Testing - About Us</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo-wrapper">
+      <div class="sprite2"></div>
+      <span class="logo-title">Learning and Testing - Awareness Group</span>
+    </div>
+    <nav class="header-nav">
+      <a href="index.html">Home</a>
+      <a href="AD.html">Our Advocacy</a>
+      <a href="MAS.html">Make a Stand</a>
+    </nav>
+  </header>
+
+  <!-- ABOUT HERO (with image inline in heading) -->
+  <section class="about-hero">
+    <h2>
+      LEARNING AND TESTING
+    </h2>
+    <h1>TRUE LEARNING MUST HAVE TRUE TESTING; TRUE TESTING REQUIRES TRUE LEARNING</h1>
+  </section>
+
+
+  <!-- ABOUT CONTENT -->
+  <section class="about-content">
+    <h2>L.T. founding</h2>
+    <p>In 1970, in the city of Panabo, a modest initiative began that would grow into an important educational space for the community. L.T., originally a small library with only a few shelves of books, was established to provide residents access to knowledge and literature at a time when public resources were limited. Over the years, it became a quiet haven for students, teachers, and avid readers, fostering a love for reading and learning. Gradually, L.T. expanded its collection and reorganized its space, evolving into a full-fledged bookroom. This transformation allowed for a wider variety of books and study areas, accommodating more visitors and programs. From its humble beginnings, L.T. stands today not just as a repository of books but as a symbol of Panabo’s commitment to education, intellectual growth, and community development. Its journey from a small library to a comprehensive bookroom reflects both the city’s progress and the enduring importance of accessible knowledge for all.</p>
+    <img src ="abtus1.jpg" alt="Old photo of LT Bookroom" class = Bookroom>
+  </section>
+
+
+  <section class="about-content">
+    <h2>Upcoming Millenia</h2>
+    <p>The future crew and staff of L.T. will play a crucial role in continuing its mission as a center of learning and community engagement. As L.T. evolves from a small library into a fully functional bookroom, the team will be responsible for managing resources, organizing programs, and assisting visitors with their learning needs. Future staff members are expected to be skilled, passionate, and adaptable, bringing innovative ideas to improve accessibility, expand the collection, and foster a love for reading among all ages. With strong leadership and collaboration, the crew will ensure that L.T. remains a welcoming and vibrant space for knowledge. Their dedication will not only maintain the library’s legacy but also help it grow as a hub for education and community development, preparing it for the challenges and opportunities of the future.</p>
+    <img src = "abtus2.jpg" alt="Photo of LT Staff" class = Staff>
+  </section>
+
+
+  <section class = "filler">
+    <h2>Oneness</h2>
+    <p>As a group, we deeply appreciate the community that has supported and inspired us throughout our journey. The people of Panabo have welcomed our initiatives, shared their insights, and provided valuable feedback, helping us grow and improve. Their enthusiasm for learning and commitment to education motivates us to work harder and create meaningful programs that benefit everyone. We recognize that a strong community is the foundation of any successful project, and we are grateful for the trust and cooperation they offer. By engaging with and listening to the community, we aim to give back, foster stronger connections, and contribute positively to the lives of those around us. Their support is not just encouragement—it is the heart of our mission.</p>
+  </section>
+   <h2>References</h2>
+  <h3>Student Photo 2</h3>
+  <p>Araullo, A. [@atomaraullo]. (2020, October 28). [Tweet]. X. https://x.com/atomaraullo/status/1320231006700331009</p>
+  <!-- Footer -->
+  <footer>
+    <div class="sprite2"></div>
+    <div class="socials">
+      <p>Recommended Websites</p>
+      <a href="https://www.savethechildren.org.ph/" target="_blank">Save the Children Philippines</a>
+      <a href="https://educationoutloud.org/grantees/youth-advocacy-drive-educational-advocacy-philippines/" target="_blank">Education Out Loud</a>
+    </div>
+    <div class="links">
+      <p>© 2024 Learning and Testing. All rights reserved.</p>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of Service</a>
+    </div>
+  </footer>
+
+  <script>
+    // Accordion: only one open at a time
+    const details = document.querySelectorAll(".accordion details");
+    details.forEach((d) => {
+      d.addEventListener("toggle", () => {
+        if (d.open) {
+          details.forEach((other) => {
+            if (other !== d) other.removeAttribute("open");
+          });
+        }
+      });
+    });
+  </script>
+</body>
+</html>
